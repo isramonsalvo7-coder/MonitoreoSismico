@@ -1,4 +1,4 @@
-    )
+    
     st.plotly_chart(fig_mapa, use_container_width=True)
 
     # -------------------------------------------------------------
